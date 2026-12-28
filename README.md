@@ -1,191 +1,242 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,50:052e2b,100:030712&height=180&section=header&text=KEVINGTONEE&fontSize=58&fontColor=E5FFF3&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%2F%2F%20BUILDING%20WHAT%27S%20NEXT&descSize=13&descColor=00E6A0&descAlignY=70" width="100%" alt="Kevingtonee — Software Engineering"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:052e2b,70:065f46,100:00ff88&height=230&section=header&text=KEVINGTONEE&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=ENGINEER.%20EXPLORE.%20SECURE.&descAlignY=58&descSize=20&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,35:052e2b,70:065f46,100:00ff88\&height=230\&section=header\&text=KEVINGTONEE\&fontSize=58\&fontColor=ffffff\&fontAlignY=36\&desc=ENGINEER.%20EXPLORE.%20SECURE.\&descAlignY=58\&descSize=20\&animation=fadeIn)" width="100%" alt="Kevingtonee - Engineer. Explore. Secure."/>
 
-### SOFTWARE ENGINEER IN THE MAKING.
+### `SOFTWARE ENGINEER`  ·  `FULL-STACK DEVELOPER`  ·  `TECH ENTHUSIAST`
 
-**I turn ideas into software, problems into solutions, and curiosity into technical ability.**
+*Building software. Exploring technology. Engineering better solutions.*
 
-[GitHub](https://github.com/kevingtonee) · [Repositories](https://github.com/kevingtonee?tab=repositories)
+\
 
-</div>
 
-```text
-kevingtonee@github:~$ ./profile.sh
+\</div>
 
-IDENTITY    Software Engineering
-FOCUS       Full-Stack Development
-INTERESTS   Systems | Security | Open Source
-MINDSET     Build. Understand. Improve.
+---
 
-STATUS      Always learning. Always building.
+```bash
+┌──[kevingtonee@github]
+└─$ whoami
+
+> Software Engineering Student
+> Full-Stack Development Enthusiast
+> Cybersecurity Explorer
+> Open-Source Learner
+
+┌──[kevingtonee@github]
+└─$ mission
+
+> Build meaningful software.
+> Understand systems deeply.
+> Solve real-world problems.
+> Make technology more secure.
+
+[STATUS] LEARNING | BUILDING | IMPROVING
 ```
 
----
+## `01` — ABOUT ME
 
-## 01 / THE ENGINEER
+Hey! I'm **Kevingtonee**, a Software Engineering student at **Multimedia University of Kenya**, passionate about building practical applications, solving challenging problems and understanding the technology powering the digital world.
 
-I'm Kevingtonee, a Software Engineering student at Multimedia University of Kenya.
+I enjoy working across different areas of software engineering, from crafting responsive user interfaces and developing backend systems to exploring Linux environments, understanding networks and learning about application security.
 
-I enjoy understanding how technology works, designing software solutions and turning ideas into functional applications.
+I believe good engineering goes beyond writing code. It's about understanding the problem, designing an effective solution, writing maintainable software and continuously improving the result.
 
-My interests span frontend and backend engineering, application architecture, databases, Linux environments and the principles of secure software development.
+- 🎓 Pursuing Software Engineering at Multimedia University of Kenya.
+- 💻 Building web applications and exploring full-stack development.
+- 🧠 Interested in software architecture, algorithms and problem-solving.
+- 🔐 Exploring cybersecurity, ethical hacking and network security.
+- 🐧 Working with Linux, Kali Linux and command-line environments.
+- 🚀 Interested in building useful products and contributing to open source.
 
-I'm particularly interested in the engineering behind products: how they are designed, how their components communicate, how they scale and how they can be made more reliable.
-
-**I don't want to simply learn technologies. I want to understand the engineering principles behind them.**
-
----
-
-## 02 / ENGINEERING FOCUS
-
-| Domain | What I'm working towards |
-|---|---|
-| Software Engineering | Clean code, architecture, maintainability and problem-solving |
-| Full-Stack Development | Building complete applications from frontend to backend |
-| Backend Engineering | APIs, databases, authentication and application logic |
-| Systems & Linux | Understanding operating systems, processes and command-line environments |
-| Application Security | Secure coding, vulnerability awareness and security fundamentals |
-| Open Source | Learning through collaboration and contributing useful code |
+> **My mindset:** Understand how things work. Build things that matter. Make them better.
 
 ---
 
-## 03 / TECHNOLOGIES
+## `02` — TECHNOLOGY STACK
 
-**LANGUAGES**
+### 💻 Programming Languages
 
-![C](https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=00599C)
-![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
+\<p> \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)" alt="C"/> \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++"/> \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/> \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/> \</p>
 
-**FRONTEND & BACKEND**
+### 🌐 Frontend Development
 
-![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=339933)
-![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=1572B6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-111827?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+\<p> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/> \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/> \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)" alt="Next.js"/> \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/> \</p>
 
-**DATABASES & INFRASTRUCTURE**
+### ⚙️ Backend & Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=4479A1)
-![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032)
-![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=FFFFFF)
-![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624)
+\<p>
+\<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>
+\<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>
+\<img src="[https://img.shields.io/badge/Neon-111827?style=for-the-badge&logo=postgresql&logoColor=00E599](https://img.shields.io/badge/Neon-111827?style=for-the-badge\&logo=postgresql\&logoColor=00E599)" alt="Neon"/>
+\</p>
 
-**DEVELOPMENT & SECURITY TOOLS**
+### 🧰 Tools, Platforms & Environments
 
-![VS Code](https://img.shields.io/badge/VS_Code-111827?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-111827?style=flat-square&logo=kalilinux&logoColor=268BEE)
-![Wireshark](https://img.shields.io/badge/Wireshark-111827?style=flat-square&logo=wireshark&logoColor=1679A7)
-![Nmap](https://img.shields.io/badge/Nmap-111827?style=flat-square&logo=linux&logoColor=4D9DE0)
-![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=4EAA25)
+\<p>
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>
+\<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>
+\<img src="[https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge\&logo=kalilinux\&logoColor=white)" alt="Kali Linux"/>
+\<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Vercel"/>
+\<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" alt="Render"/>
+\</p>
+
+### 🔐 Cybersecurity & Networking
+
+\<p>
+\<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" alt="Wireshark"/>
+\<img src="[https://img.shields.io/badge/Nmap-00457C?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge\&logo=linux\&logoColor=white)" alt="Nmap"/>
+\<img src="[https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge\&logo=gnubash\&logoColor=white)" alt="Bash"/>
+\</p>
+
+\<sub>Technologies represent my development toolkit and areas of practical exploration; proficiency varies by technology.\</sub>
 
 ---
 
-## 04 / SELECTED ENGINEERING WORK
+## `03` — FEATURED PROJECTS
 
-### 01 — ILANA
-**E-commerce · Full-Stack Development**
+A selection of projects that reflect my interests in software engineering, application development and problem-solving.
 
-A production-oriented e-commerce platform built to provide a modern online shopping experience.
+### 🛍️ 01. ILANA — E-commerce Platform
 
-- Responsive storefront and product discovery.
+**Full-Stack Development / E-commerce Engineering**
+
+A modern e-commerce platform developed to deliver a smooth online shopping experience, with a responsive storefront and integrated backend services.
+
+**Highlights**
+
 - Product and category management.
+- Responsive storefront and shopping experience.
 - Backend API and database integration.
-- Deployment, SEO and production configuration.
+- Production deployment and search engine optimization.
 
-`Next.js` `TypeScript` `PostgreSQL` `Neon` `Render` `Vercel`
+**Technology:** `Next.js` `TypeScript` `PostgreSQL` `Neon` `Render` `Vercel`
 
-[Explore the repository →](https://github.com/kevingtonee/ilana-ecommerce)
 
----
-
-### 02 — CampusConnect
-**Education Technology · Application Development**
-
-A university events platform designed to bring students and event organizers together through a centralized event discovery and registration experience.
-
-- Event discovery and categorization.
-- Student registration.
-- Organizer management workflows.
-- Event communication and reminders.
-
-`React` `TypeScript` `Tailwind CSS`
 
 ---
 
-### 03 — Pip-Pilot
-**Software Engineering · Financial Technology**
+### 🎓 02. CampusConnect — University Events Platform
 
-An application development project exploring the engineering of trading workflows and financial data tools.
+**Education Technology / Application Development**
 
-`Next.js` `TypeScript` `Database Engineering`
+A university events platform designed to improve how students discover events and how organizers communicate with their campus communities.
+
+**Highlights**
+
+- Centralized event discovery.
+- Event categorization and filtering.
+- Student registration workflows.
+- Organizer management and event communication.
+
+**Technology:** `React` `TypeScript` `Tailwind CSS`
+
+*Development project.*
+
+---
+
+### ⚙️ 03. Pip-Pilot — Trading Software
+
+**Software Engineering / Financial Technology**
+
+An application development project focused on building structured trading workflows and exploring financial data management.
+
+**Areas of development**
+
+- Application architecture and database design.
+- Trading workflow management.
+- Data handling and analysis.
+- Reliable application development.
 
 *Active development.*
 
 ---
 
-### 04 — Algorithms & Computer Science
-**Problem Solving · Software Fundamentals**
+### 🧮 04. Algorithms & Computer Science
 
-Exploring algorithmic problem-solving and foundational computer science through practical implementations.
+**Algorithms / Problem Solving**
 
-Areas of interest include graph traversal, search algorithms, data structures and algorithmic complexity.
+Exploring foundational computer science concepts through practical implementations and experiments.
 
-[Explore repositories →](https://github.com/kevingtonee?tab=repositories)
+**Areas of interest**
+
+- Graph traversal algorithms.
+- Breadth-First Search (BFS).
+- Depth-First Search (DFS).
+- Uniform Cost Search (UCS).
+- Data structures and algorithmic complexity.
+
+
 
 ---
 
-## 05 / CURRENTLY EXPLORING
+## `04` — CURRENTLY EXPLORING
 
 ```text
-[01] Advanced TypeScript & JavaScript
-[02] Backend Architecture & API Design
+[01] Full-Stack Application Architecture
+[02] Advanced JavaScript & TypeScript
 [03] Data Structures & Algorithms
-[04] Linux & Systems Programming
-[05] Network Security & Application Security
-[06] Software Testing & Engineering Practices
-[07] Open Source Collaboration
+[04] Backend Development & API Design
+[05] Linux & Systems Fundamentals
+[06] Network Security & Penetration Testing
+[07] Secure Software Development
+[08] Open-Source Collaboration
 ```
 
 ---
 
-## 06 / GITHUB ACTIVITY
+## `05` — GITHUB STATISTICS
 
-<div align="center">
+\<div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kevingtonee&show_icons=true&hide_border=true&bg_color=030712&title_color=00E6A0&icon_color=00E6A0&text_color=CBD5E1)](https://github.com/kevingtonee)
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=kevingtonee&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E599&icon_color=00E599&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kevingtonee\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00E599\&icon_color=00E599\&text_color=C9D1D9\&rank_icon=github)" alt="Kevingtonee GitHub statistics"/>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kevingtonee&layout=compact&hide_border=true&bg_color=030712&title_color=00E6A0&text_color=CBD5E1)](https://github.com/kevingtonee?tab=repositories)
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kevingtonee&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E599&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=kevingtonee\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=00E599\&text_color=C9D1D9)" alt="Most used programming languages"/>
 
-</div>
+\<br/>
 
----
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=kevingtonee&hide_border=true&background=0D1117&ring=00E599&fire=00E599&currStreakLabel=00E599&sideLabels=C9D1D9&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=kevingtonee\&hide_border=true\&background=0D1117\&ring=00E599\&fire=00E599\&currStreakLabel=00E599\&sideLabels=C9D1D9\&dates=8B949E)" alt="GitHub contribution streak"/>
 
-## 07 / BEYOND THE CODE
+\</div>
 
-I also run **DarkSyntax**, where I explore technology and share my interest in the digital world.
-
-I'm interested in meeting developers, collaborating on meaningful projects and learning from people building interesting things.
-
-**Open to:** Technical collaboration · Open-source projects · Engineering discussions.
-
-[GitHub Profile](https://github.com/kevingtonee) · [GitHub Repositories](https://github.com/kevingtonee?tab=repositories)
+\<sub>Statistics are dynamically generated by third-party services and may occasionally be unavailable. Language percentages represent repository composition, not proficiency.\</sub>
 
 ---
 
-<div align="center">
+## `06` — BEYOND THE CODE
 
-### BUILD WITH PURPOSE. ENGINEER WITH PRECISION.
+Technology is more than a profession to me; it's an opportunity to understand problems, explore ideas and create things that make a difference.
 
-`LEARN` &nbsp; / &nbsp; `BUILD` &nbsp; / &nbsp; `IMPROVE` &nbsp; / &nbsp; `REPEAT`
+Outside software development, I enjoy:
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,50:064e3b,100:030712&height=65&section=footer" width="100%" alt="Kevingtonee terminal footer"/>
+- Exploring emerging technologies.
+- Learning about cybersecurity and digital security.
+- Experimenting with Linux and development environments.
+- Sharing technology-related content through **DarkSyntax**.
 
-</div>
+---
+
+## `07` — CONNECT WITH ME
+
+I'm always interested in meeting developers, exchanging ideas, learning from experienced engineers and collaborating on meaningful projects.
+
+\<div align="center">
+
+\
+
+
+\</div>
+
+---
+
+\<div align="center">
+
+### `HACK TO LEARN. BUILD TO SECURE. INNOVATE TO MAKE A DIFFERENCE.`
+
+**LEARN   /   BUILD   /   IMPROVE   /   REPEAT**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,35:065f46,70:052e2b,100:050816&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00ff88,35:065f46,70:052e2b,100:050816\&height=120\&section=footer)" width="100%" alt="Kevingtonee green terminal footer"/>
+
+\</div>
