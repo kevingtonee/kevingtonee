@@ -1,0 +1,74 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" role="img" aria-label="Animated terminal showing Kevingtonee profile">
+  <defs>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#052e2b"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 15px; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #8b949e; }
+      .prompt-user { fill: #00ff88; }
+      .prompt-sep { fill: #8b949e; }
+      .prompt-path { fill: #7dd3fc; }
+      .cmd { fill: #ffffff; }
+      .out { fill: #c9d1d9; }
+      .accent { fill: #00e599; }
+      .status { fill: #00ff88; }
+      .cursor { fill: #00ff88; font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; font-size: 15px; }
+    </style>
+  </defs>
+
+  <!-- Window -->
+  <rect x="1" y="1" width="978" height="418" rx="10" fill="#0d1117" stroke="#1f3a2f" stroke-width="1.5"/>
+  <rect x="1" y="1" width="978" height="40" rx="10" fill="url(#bar)"/>
+  <rect x="1" y="30" width="978" height="12" fill="url(#bar)"/>
+  <line x1="1" y1="41" x2="979" y2="41" stroke="#00e599" stroke-opacity="0.25"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="21" r="6" fill="#27c93f"/>
+  <text x="490" y="25" text-anchor="middle" class="title">kevingtonee@github: ~</text>
+  <rect x="80" y="40" width="220" height="1" fill="#00e599" opacity="0.35" filter="url(#glow)"/>
+
+  <g class="mono">
+    <!-- whoami -->
+    <text x="28" y="80"><tspan class="prompt-user">kevingtonee@github</tspan><tspan class="prompt-sep">:</tspan><tspan class="prompt-path">~</tspan><tspan class="prompt-sep">$ </tspan></text>
+    <g clip-path="url(#clip1)"><text x="235" y="80" class="cmd">whoami</text></g>
+    <clipPath id="clip1"><rect x="235" y="62" width="90" height="24"><animate attributeName="width" from="0" to="90" dur="0.6s" begin="0.3s" fill="freeze"/></rect></clipPath>
+
+    <text x="28" y="108" class="accent">Kevingtonee</text>
+    <text x="28" y="130" class="out">Software Engineering Student @ Multimedia University of Kenya</text>
+
+    <!-- interests -->
+    <text x="28" y="164"><tspan class="prompt-user">kevingtonee@github</tspan><tspan class="prompt-sep">:</tspan><tspan class="prompt-path">~</tspan><tspan class="prompt-sep">$ </tspan></text>
+    <g clip-path="url(#clip2)"><text x="235" y="164" class="cmd">cat interests.txt</text></g>
+    <clipPath id="clip2"><rect x="235" y="146" width="170" height="24"><animate attributeName="width" from="0" to="170" dur="1.0s" begin="1.4s" fill="freeze"/></rect></clipPath>
+
+    <text x="28" y="192" class="out"><tspan class="accent">&#8594; </tspan>full-stack development</text>
+    <text x="28" y="214" class="out"><tspan class="accent">&#8594; </tspan>backend engineering &amp; system design</text>
+    <text x="28" y="236" class="out"><tspan class="accent">&#8594; </tspan>cybersecurity &amp; network security</text>
+    <text x="28" y="258" class="out"><tspan class="accent">&#8594; </tspan>linux, open source &amp; continuous learning</text>
+
+    <!-- mission -->
+    <text x="28" y="292"><tspan class="prompt-user">kevingtonee@github</tspan><tspan class="prompt-sep">:</tspan><tspan class="prompt-path">~</tspan><tspan class="prompt-sep">$ </tspan></text>
+    <g clip-path="url(#clip3)"><text x="235" y="292" class="cmd">cat mission.txt</text></g>
+    <clipPath id="clip3"><rect x="235" y="274" width="160" height="24"><animate attributeName="width" from="0" to="160" dur="0.9s" begin="3.0s" fill="freeze"/></rect></clipPath>
+
+    <text x="28" y="320" class="out">build meaningful software. understand systems deeply.</text>
+    <text x="28" y="342" class="out">solve real problems. make technology more secure.</text>
+
+    <!-- status -->
+    <text x="28" y="376"><tspan class="prompt-user">kevingtonee@github</tspan><tspan class="prompt-sep">:</tspan><tspan class="prompt-path">~</tspan><tspan class="prompt-sep">$ </tspan></text>
+    <g clip-path="url(#clip4)"><text x="235" y="376" class="cmd">echo $STATUS</text></g>
+    <clipPath id="clip4"><rect x="235" y="358" width="130" height="24"><animate attributeName="width" from="0" to="130" dur="0.8s" begin="4.4s" fill="freeze"/></rect></clipPath>
+
+    <text x="28" y="400" class="status" filter="url(#glow)">LEARNING  |  BUILDING  |  IMPROVING</text>
+    <text x="350" y="400" class="cursor">█<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="5.4s" repeatCount="indefinite"/></text>
+  </g>
+</svg>
